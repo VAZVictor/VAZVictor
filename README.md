@@ -6,7 +6,7 @@
 
 ### Student Developer from Austria | Clean Architecture | Dynamic UIs
 
-<!-- Main profile introduction text followed by navigation and profile view badges -->
+<!-- introduction text followed by navigation and profile view badges -->
 I am a passionate developer from Austria and a student at **4AHIF**. I enjoy building maintainable applications, intuitive user interfaces, and practical software solutions with a strong focus on clean architecture, validation, and MVC design.
 
 [![GitHub](https://img.shields.io/badge/GitHub-VAZVictor-181717?style=for-the-badge&logo=github&logoColor=white )](https://github.com/VAZVictor )
