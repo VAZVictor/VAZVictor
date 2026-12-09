@@ -48,6 +48,7 @@ At the moment, I am especially interested in **Quarkus-based backend application
   <img src="https://img.shields.io/badge/C%23-9B1B30?style=for-the-badge&logo=c#&logoColor=white" alt="C Sharp" />
   <img src="https://img.shields.io/badge/JavaScript-9B1B30?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-9B1B30?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PL%20SQL-6E1423?style=for-the-badge&logo=databricks&logoColor=white" alt="PL SQL" />
 </p>
 
 ### Frameworks, Databases, and Tools
@@ -60,7 +61,6 @@ At the moment, I am especially interested in **Quarkus-based backend application
   <img src="https://img.shields.io/badge/.NET-6E1423?style=for-the-badge&logo=.net&logoColor=white" alt=".NET" />
   <img src="https://img.shields.io/badge/SQL-6E1423?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/SQLite-6E1423?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/PL%20SQL-6E1423?style=for-the-badge&logo=databricks&logoColor=white" alt="PL SQL" />
   <img src="https://img.shields.io/badge/PostgreSQL-6E1423?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Docker-6E1423?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-6E1423?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
